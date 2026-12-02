@@ -98,7 +98,7 @@ Para Manovich, la remixabilidad profunda consiste en que las técnicas de un med
 Aquí hablo desde la analogía, no desde el juego: no he jugado a THE FINALS y baso el análisis en las fuentes citadas. Pero conozco el problema de fondo, y por eso me parece una frontera interesante para el artista técnico: la geometría ya no se diseña solo para ser mirada, sino para comportarse. He creado rocas y muros de hormigón destructibles en Unreal y sé que lo difícil es el equilibrio entre calidad y rendimiento. Yo siempre antepongo el rendimiento, vigilo la GPU en tiempo real y hago pruebas de estrés con más carga de la que tendrá el producto final. En un juego donde todo se rompe, esa disciplina es el propio diseño: cada decisión de topología, de fracturación o de coste de simulación acaba afectando a cómo se juega.
 
 
-#### Esquema del flujo de trabajo
+#### Esquema del flujo de trabajo (pipeline)
 
 ```mermaid
 flowchart LR
@@ -143,7 +143,7 @@ Las marcas, los nombres y los materiales de terceros pertenecen a sus propietari
 
 ## 8. Declaración de uso de inteligencia artificial
 
-Se ha utilizado Claude (Anthropic) como apoyo durante la planificación y documentación del trabajo, para localizar y contrastar fuentes y organizar los conceptos de análisis. La experiencia profesional que sustenta las reflexiones es propia.
+Se ha utilizado Claude (Anthropic) como apoyo durante la planificación y documentación del trabajo, para localizar y contrastar fuentes y organizar los conceptos de análisis. También se ha usado para corregir y acabar el código simple de "Mermaid" de los esquemas. La experiencia profesional que sustenta las reflexiones es propia.
 
 Anthropic. (2026). *Claude* [Modelo de lenguaje de gran tamaño]. https://claude.ai
 
